@@ -62,6 +62,12 @@ return {
         -- },
         pickers = {
           find_files = {
+            layout_strategy = 'flex',
+            layout_config = {
+              flip_columns = 120,
+              horizontal = { preview_cutoff = 0 },
+              vertical = { preview_cutoff = 0 },
+            },
             -- `hidden = true` will still show the inside of `.git/` as it's not `.gitignore`d.
             find_command = { 'rg', '--files', '--hidden', '--glob', '!**/.git/*' },
           },
