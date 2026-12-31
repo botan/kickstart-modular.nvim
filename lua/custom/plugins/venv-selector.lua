@@ -1,24 +1,14 @@
-return {
-  'linux-cultist/venv-selector.nvim',
-  dependencies = {
-    'neovim/nvim-lspconfig',
-    'mfussenegger/nvim-dap',
-    'mfussenegger/nvim-dap-python',
-    {
-      'nvim-telescope/telescope.nvim',
-      branch = '0.1.x',
-      dependencies = { 'nvim-lua/plenary.nvim' },
-    },
-  },
-  branch = 'main',
-  lazy = false,
-  config = function()
-    require('venv-selector').setup {
-      search_venv_managers = true,
-      search_workspace = true,
-    }
-  end,
-  keys = {
-    { '<leader>sv', '<cmd>VenvSelect<cr>' },
-  },
+vim.pack.add {
+  { src = 'https://github.com/linux-cultist/venv-selector.nvim', version = 'main' },
+  'https://github.com/neovim/nvim-lspconfig',
+  'https://github.com/mfussenegger/nvim-dap',
+  'https://github.com/mfussenegger/nvim-dap-python',
+  { src = 'https://github.com/nvim-telescope/telescope.nvim', version = '0.1.x' },
+  'https://github.com/nvim-lua/plenary.nvim',
 }
+
+require('venv-selector').setup {
+  search_venv_managers = true,
+  search_workspace = true,
+}
+vim.keymap.set('n', '<leader>sv', '<Cmd>VenvSelect<CR>')
