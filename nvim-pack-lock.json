@@ -83,10 +83,6 @@
       "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
-    "slimux.nvim": {
-      "rev": "7c2ef09c31b8e28156e209e73cf7bff044ab93cf",
-      "src": "https://github.com/EvWilson/slimux.nvim"
-    },
     "smear-cursor.nvim": {
       "rev": "ddd99b36308bcbe67c507e388423d779107f2bd5",
       "src": "https://github.com/sphamba/smear-cursor.nvim"
